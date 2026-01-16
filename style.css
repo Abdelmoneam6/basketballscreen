@@ -1,0 +1,43 @@
+.scoreboard{
+    display: flex;
+    justify-content: space-around;
+    background-color: #1c2753;
+    padding: 30px;
+    width: 500px;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+.team h2{
+    color: white;
+    margin-top: 10px;
+
+}
+
+.score{
+   background-color: black;
+   color: red;
+   font-size: 64px;
+   width: 120px;
+   padding: 15px;
+   margin: 10px auto;
+   border-radius: 5px;
+   font-family: 'Courier New', Courier, monospace;
+}
+
+.buttons button{
+   margin: 5px;
+   padding: 8px 12px ;
+   font-size: 14px;
+   cursor: pointer;
+}
+
+.reset{
+    display: block;
+    background-color: #1c2753;
+    color: white;
+    margin: 20px auto;
+    width: 50px;
+    padding: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
